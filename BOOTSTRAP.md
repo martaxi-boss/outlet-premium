@@ -7,7 +7,8 @@ Registo de decisões comerciais — 2026-12-09.
 - Segmento: **Outlet Premium**.
 - Primeiro nicho a estudar: **Casual & Lifestyle**, para homem e mulher.
 - Proposta de valor: produtos de qualidade a preços de oportunidade, sem competir pelo preço mais baixo.
-- Três pilares: excedentes de stock de qualidade, fim de coleção e oportunidades com descontos reais e verificáveis.
+- Três pilares: qualidade premium, seleção criteriosa de marcas e produtos, e oportunidades comerciais genuínas com preços vantajosos e descontos reais e verificáveis.
+- Âmbito da oferta: investigar e selecionar comerciantes e produtos Outlet em todo o mundo, incluindo outlets de marca, artigos de coleções atuais ou anteriores, excedentes de stock e fins de coleção. O fim de coleção é uma possibilidade, não uma condição obrigatória. A qualidade, a autenticidade e o valor da oportunidade comercial são os critérios de seleção.
 - Privilegiar marcas originais, diferenciadas, qualidade dos materiais e uma seleção comercial coerente.
 
 ## 2. Categorias aprovadas
