@@ -39,6 +39,15 @@ Montras independentes, sem loja Shopify própria, sem stock próprio e sem gest�
 
 Estudar Europa (UE e restantes países europeus) e resto do mundo, incluindo cidades com potencial. Comparar poder de compra, crescimento da procura, concorrência, qualidade e diferenciação, comissões, custos de aquisição de clientes, stock regional, prazos, portes, impostos e devoluções. Validar condições comerciais e autorização de catálogo, atualização de stock e tracking antes do lançamento.
 
+### 4.1. Registo de investigação — 09/12/2026
+
+- [Relatório de fornecedores, checkout integrado e mercados](research/2026-12-09-fornecedores-outlet-premium.md).
+- [Triagem integral dos 243 domínios da amostra original](research/2026-12-09-triagem-243.csv): 22 categorias relevantes, 25 nichos inicialmente por apurar, 196 fora do núcleo pela classificação original. Zero fornecedores integralmente aprovados.
+- Nesta investigação, aplicar prioridade a marcas conhecidas e reconhecidas (incluindo perfumes), produtos originais e oportunidades Outlet genuínas; excluir desporto.
+- Procurar checkout incorporado na nossa montra, sem redirecionar para a loja do comerciante, pagamento ao fornecedor e comissão verificável, independentemente da tecnologia (Buy Button ou equivalente). Identificar legalmente o vendedor ao consumidor antes da compra; validar catálogo, stock, portes, impostos, devoluções e tracking.
+- Pistas comerciais: Ditano (Itália), Jeans Mate (Japão), Caterpillar Chile (apenas casual), Rockford Collection (EUA, secundário). Firmly, EmbedUp e Shoppable são pistas de integração, não comerciantes aprovados.
+- Prioridades de investigação: UE (Itália, estudar Portugal/Espanha como destinos), EUA e Japão; Chile secundário. Não há ainda países aprovados para lançamento. Não iniciar implementação nem assumir adesão comercial antes de validação.
+
 ## 5. Estado e próximos passos
 
 - Conceito e categorias: definidos.
