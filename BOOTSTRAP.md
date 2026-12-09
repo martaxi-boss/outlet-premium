@@ -60,6 +60,36 @@ Estudar Europa (UE e restantes países europeus) e resto do mundo, incluindo cid
 
 - **Fanatics / Fanatics Cloud Commerce** — referência de operação comercial delegada, a estudar futuramente. Exemplo: [loja oficial da Fórmula 1](https://f1store.formula1.com/), com checkout na montra e Fanatics como vendedor responsável pela cobrança, expedição, devoluções e pós-venda. A remuneração das parcerias deste tipo é negociada; comissão exata, custos, acesso de empresas independentes e catálogo de marcas elegíveis não comprovados. Não confundir com o programa convencional de afiliação por links. Esta referência não constitui aprovação de fornecedor nem alteração das categorias do projeto ou da exclusão de desporto. [Auditoria Fanatics](research/2026-12-09-fanatics-f1-checkout.md).
 
+### 4.3. Levantamento dos operadores Outlet na Europa — 09/12/2026
+
+Registo de investigação autorizado pelo proprietário. Lista de marketplaces, clubes de vendas privadas e retalhistas multimarcas a estudar como potenciais redes comerciais ou referências de montra. A inclusão nesta lista não confirma atividade atual em todos os mercados, autorização de catálogo, checkout integrado externo, comissões, custos ou elegibilidade comercial.
+
+| Operador / loja | Origem ou mercado de referência | Especialização |
+|---|---|---|
+| [Secret Sales](https://www.secretsales.com/) | Reino Unido | Moda premium e beleza |
+| [Dress-for-less](https://www.dress-for-less.de/) | Alemanha | Moda Outlet |
+| [Afound](https://www.afound.com/) | Suécia | Moda e lifestyle |
+| [Dreivip](https://www.dreivip.com/) | Espanha | Marcas Outlet |
+| [Otrium](https://www.otrium.com/) | Países Baixos | Excedentes de marcas premium |
+| [BestSecret](https://www.bestsecret.com/) | Alemanha | Premium e luxo |
+| [Veepee](https://www.veepee.fr/) | França | Vendas privadas |
+| [Privalia](https://www.privalia.com/) | Espanha | Outlet multimarcas |
+| [Showroomprivé](https://www.showroomprive.pt/) | França | Moda, joalharia e perfumaria |
+| [Beauté Privée](https://www.beauteprivee.fr/) | França | Beleza e perfumaria |
+| [SaldiPrivati](https://www.saldiprivati.com/) | Itália | Vendas privadas |
+| [The Bradery](https://thebradery.com/pt/) | França | Moda premium |
+| [Première](https://www.premiere.club/) | França | Moda de luxo |
+| [ClubeFashion](https://www.clubefashion.com/) | Portugal | Outlet multimarcas |
+| [Lounge by Zalando](https://www.zalando-lounge.de/) | Alemanha | Moda e acessórios |
+| [Outletcity](https://www.outletcity.com/) | Alemanha | Premium e luxo |
+| [THE OUTNET](https://www.theoutnet.com/) | Reino Unido | Luxo e designers |
+| [YOOX](https://www.yoox.com/) | Itália | Moda de designers |
+| [Shopla Outlet](https://outlet.shopla.co/) | Suíça | Outlet de comerciantes Shopify |
+
+Prioridade de investigação: Secret Sales Group (incluindo as montras do grupo Dress-for-less, Afound e Dreivip, sujeitas a validação de atividade), Otrium e restantes redes de marcas. Distinguir montras pertencentes ao próprio grupo de montras de operadores independentes autorizados. Confirmar se existe adesão externa, catálogo autorizado, checkout incorporado, cobrança e pós-venda pelo parceiro, comissão líquida verificável e ausência de custos fixos obrigatórios. Shopla Outlet fica apenas como referência caso o checkout redirecione para o comerciante.
+
+Nenhum operador desta lista fica aprovado pela sua inclusão. Mantêm-se integralmente as regras da secção 3 e as categorias e exclusões da secção 2. Não iniciar implementação, contratação ou abertura de contas com base neste levantamento.
+
 ## 5. Estado e próximos passos
 
 - Conceito e categorias: definidos.
