@@ -60,35 +60,58 @@ Estudar Europa (UE e restantes países europeus) e resto do mundo, incluindo cid
 
 - **Fanatics / Fanatics Cloud Commerce** — referência de operação comercial delegada, a estudar futuramente. Exemplo: [loja oficial da Fórmula 1](https://f1store.formula1.com/), com checkout na montra e Fanatics como vendedor responsável pela cobrança, expedição, devoluções e pós-venda. A remuneração das parcerias deste tipo é negociada; comissão exata, custos, acesso de empresas independentes e catálogo de marcas elegíveis não comprovados. Não confundir com o programa convencional de afiliação por links. Esta referência não constitui aprovação de fornecedor nem alteração das categorias do projeto ou da exclusão de desporto. [Auditoria Fanatics](research/2026-12-09-fanatics-f1-checkout.md).
 
-### 4.3. Levantamento dos operadores Outlet na Europa — 09/12/2026
+### 4.3. Outlet Premium — operadores europeus e respetivos marketplaces — 09/12/2026
 
 Registo de investigação autorizado pelo proprietário. Lista de marketplaces, clubes de vendas privadas e retalhistas multimarcas a estudar como potenciais redes comerciais ou referências de montra. A inclusão nesta lista não confirma atividade atual em todos os mercados, autorização de catálogo, checkout integrado externo, comissões, custos ou elegibilidade comercial.
 
-| Operador / loja | Origem ou mercado de referência | Especialização |
-|---|---|---|
-| [Secret Sales](https://www.secretsales.com/) | Reino Unido | Moda premium e beleza |
-| [Dress-for-less](https://www.dress-for-less.de/) | Alemanha | Moda Outlet |
-| [Afound](https://www.afound.com/) | Suécia | Moda e lifestyle |
-| [Dreivip](https://www.dreivip.com/) | Espanha | Marcas Outlet |
-| [Otrium](https://www.otrium.com/) | Países Baixos | Excedentes de marcas premium |
-| [BestSecret](https://www.bestsecret.com/) | Alemanha | Premium e luxo |
-| [Veepee](https://www.veepee.fr/) | França | Vendas privadas |
-| [Privalia](https://www.privalia.com/) | Espanha | Outlet multimarcas |
-| [Showroomprivé](https://www.showroomprive.pt/) | França | Moda, joalharia e perfumaria |
-| [Beauté Privée](https://www.beauteprivee.fr/) | França | Beleza e perfumaria |
-| [SaldiPrivati](https://www.saldiprivati.com/) | Itália | Vendas privadas |
-| [The Bradery](https://thebradery.com/pt/) | França | Moda premium |
-| [Première](https://www.premiere.club/) | França | Moda de luxo |
-| [ClubeFashion](https://www.clubefashion.com/) | Portugal | Outlet multimarcas |
-| [Lounge by Zalando](https://www.zalando-lounge.de/) | Alemanha | Moda e acessórios |
-| [Outletcity](https://www.outletcity.com/) | Alemanha | Premium e luxo |
-| [THE OUTNET](https://www.theoutnet.com/) | Reino Unido | Luxo e designers |
-| [YOOX](https://www.yoox.com/) | Itália | Moda de designers |
-| [Shopla Outlet](https://outlet.shopla.co/) | Suíça | Outlet de comerciantes Shopify |
+| Nº | Operador / loja | País de origem ou mercado de referência | Marketplace / plataforma | Especialização |
+|---:|---|---|---|---|
+| 1 | [Secret Sales](https://www.secretsales.com/) | Reino Unido | Secret Sales v2 / Mirakl anterior | Moda premium e beleza |
+| 2 | [Dress-for-less](https://www.dress-for-less.de/) | Alemanha | Secret Sales v2 | Moda Outlet |
+| 3 | [Afound](https://www.afound.com/) | Suécia | Secret Sales v2 | Moda e lifestyle |
+| 4 | [Dreivip](https://www.dreivip.com/) | Espanha | Secret Sales v2 | Marcas Outlet |
+| 5 | [Otrium](https://www.otrium.com/) | Países Baixos | Marketplace próprio Otrium | Excedentes de marcas premium |
+| 6 | [BestSecret](https://www.bestsecret.com/) | Alemanha | Mirakl | Premium e luxo |
+| 7 | [Veepee](https://www.veepee.fr/) | França | Brandsplace / PinkConnect | Vendas privadas |
+| 8 | [Privalia](https://www.privalia.com/) | Espanha | Brandsplace / PinkConnect | Outlet multimarcas |
+| 9 | [Showroomprivé](https://www.showroomprive.pt/) | França | Mirakl / SRP Marketplace | Moda, joalharia e perfumaria |
+| 10 | [Beauté Privée](https://www.beauteprivee.fr/) | França | Showroomprivé Group — tecnologia específica por confirmar | Beleza e perfumaria |
+| 11 | [SaldiPrivati](https://www.saldiprivati.com/) | Itália | Showroomprivé Group — tecnologia específica por confirmar | Vendas privadas |
+| 12 | [The Bradery](https://thebradery.com/pt/) | França | Shopify + Garnet Marketplace | Moda premium |
+| 13 | [Première](https://www.premiere.club/) | França | Symmetric / The Bradery — tecnologia específica por confirmar | Moda de luxo |
+| 14 | [ClubeFashion](https://www.clubefashion.com/) | Portugal | Mirakl — identificação histórica | Outlet multimarcas |
+| 15 | [Lounge by Zalando](https://www.zalando-lounge.de/) | Alemanha | Plataforma própria Zalando | Moda e acessórios |
+| 16 | [Outletcity](https://www.outletcity.com/) | Alemanha | Tradebyte TB.Market | Premium e luxo |
+| 17 | [THE OUTNET](https://www.theoutnet.com/) | Reino Unido | Plataforma própria | Luxo e designers |
+| 18 | [YOOX](https://www.yoox.com/) | Itália | Mirakl / YOOX | Moda de designers |
+| 19 | [Shopla Outlet](https://outlet.shopla.co/) | Suíça | Shopify + Shopla Marketplace | Outlet de comerciantes Shopify |
 
 Prioridade de investigação: Secret Sales Group (incluindo as montras do grupo Dress-for-less, Afound e Dreivip, sujeitas a validação de atividade), Otrium e restantes redes de marcas. Distinguir montras pertencentes ao próprio grupo de montras de operadores independentes autorizados. Confirmar se existe adesão externa, catálogo autorizado, checkout incorporado, cobrança e pós-venda pelo parceiro, comissão líquida verificável e ausência de custos fixos obrigatórios. Shopla Outlet fica apenas como referência caso o checkout redirecione para o comerciante.
 
 Nenhum operador desta lista fica aprovado pela sua inclusão. Mantêm-se integralmente as regras da secção 3 e as categorias e exclusões da secção 2. Não iniciar implementação, contratação ou abertura de contas com base neste levantamento.
+
+### 4.4. Plataformas tecnológicas e redes comerciais a investigar
+
+| Plataforma | País de origem | Website |
+|---|---|---|
+| Secret Sales Group | Reino Unido | [secretsales.com](https://www.secretsales.com/) |
+| Mirakl | França | [mirakl.com](https://www.mirakl.com/) |
+| Tradebyte | Alemanha | [tradebyte.com](https://www.tradebyte.com/) |
+| Garnet Marketplace | França | [garnetmarketplace.com](https://garnetmarketplace.com/) |
+| Brandsplace / PinkConnect | França | [veepee.com](https://www.veepee.com/) |
+| ChannelEngine | Países Baixos | [channelengine.com](https://www.channelengine.com/) |
+| Rithum | Estados Unidos | [rithum.com](https://www.rithum.com/) |
+| Shopify | Canadá | [shopify.com](https://www.shopify.com/) |
+| Otrium | Países Baixos | [otrium.com](https://www.otrium.com/) |
+
+Distinguir tecnologia de operação de marketplace (por exemplo, Mirakl, Tradebyte TB.Market, Garnet), integradores de catálogos e encomendas (por exemplo, ChannelEngine e Rithum) e operadores com redes comerciais próprias. A identificação de uma tecnologia num operador não implica acesso externo à sua rede de fornecedores nem confirmação de que a tecnologia continua em produção. Secret Sales v2 é a integração comercial identificada para várias montras do grupo, não uma oferta white label externa comprovada.
+
+Referências técnicas para aprofundamento:
+- [ChannelEngine — Secret Sales v2](https://support.channelengine.com/hc/en-us/articles/38834996440349-Secret-Sales-v2-marketplace-guide).
+- [Tradebyte — estudo de caso Outletcity](https://www.tradebyte.com/en/retailers/retailer-success-stories/how-outletcity-expanded-its-brand-ecosystem-through-a-curated-marketplace/).
+- [Garnet Marketplace — estudo de caso The Bradery](https://garnetmarketplace.com/case-studies/the-bradery.html).
+
+Objetivo: estudar estas redes e soluções para determinar quais permitem montras independentes com catálogo autorizado, checkout incorporado, operação comercial delegada, comissão líquida verificável e ausência de custos fixos obrigatórios, conforme a secção 3. Priorizar Tradebyte, Mirakl, Garnet Marketplace e Secret Sales Group para esclarecer o modelo comercial, sem excluir as restantes pistas. Nenhuma plataforma está aprovada; os vínculos tecnológicos, a sua atualidade e as condições comerciais devem ser validados antes de qualquer contratação ou implementação.
 
 ## 5. Estado e próximos passos
 
