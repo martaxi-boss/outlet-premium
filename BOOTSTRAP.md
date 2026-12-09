@@ -27,6 +27,14 @@ Registo de decisões comerciais — 2026-12-09.
 
 Montras independentes, sem loja Shopify própria, sem stock próprio e sem gestão direta de pagamentos ou expedição. Privilegiar o Buy Button do comerciante ou integração equivalente autorizada, com checkout do comerciante e atribuição verificável de comissões. O comerciante deverá gerir encomendas, envios e devoluções segundo o acordo comercial. Não assumir que um programa de afiliados ou a deteção de Buy Button comprova autorização de integração externa.
 
+### 3.1. Pesquisa prioritária de fornecedores — Shopify Buy Button
+
+- Identificar comerciantes e fornecedores Outlet Premium em todo o mundo que já utilizem o **Shopify Buy Button** (botão de compra integrável em sites externos), ou que disponibilizem esse canal para parceiros. Utilizar os diretórios de deteção desta tecnologia como ponto de partida, separando Europa e resto do mundo.
+- Filtrar os comerciantes que aceitem expressamente a integração em montras comerciais independentes, sem exigir uma loja Shopify própria ao Outlet Premium.
+- Validar a autorização de utilização do catálogo, a atualização de preços e stock, o checkout do comerciante, a atribuição de comissões e as condições de shipping e devoluções por mercado.
+- Distinguir deteção técnica de Buy Button, autorização comercial e tracking de comissões efetivamente validado. Não considerar um fornecedor aprovado sem confirmação destas condições.
+- Privilegiar o Shopify Buy Button; admitir integrações equivalentes autorizadas que respeitem o mesmo modelo comercial.
+
 ## 4. Seleção de mercados e fornecedores
 
 Estudar Europa (UE e restantes países europeus) e resto do mundo, incluindo cidades com potencial. Comparar poder de compra, crescimento da procura, concorrência, qualidade e diferenciação, comissões, custos de aquisição de clientes, stock regional, prazos, portes, impostos e devoluções. Validar condições comerciais e autorização de catálogo, atualização de stock e tracking antes do lançamento.
