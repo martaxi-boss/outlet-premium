@@ -23,103 +23,79 @@ Registo de decisões comerciais — 2026-12-09.
 
 **Exclusão expressa:** não misturar moda desportiva, calçado de competição, fitness ou equipamentos destinados à prática de desporto. Um eventual Outlet Premium desportivo será um projeto independente.
 
-## 3. Modelo comercial definitivo — parceiro de vendas com checkout integrado
+## 3. Modelo comercial definitivo — retalho independente com fornecimento grossista
 
-O Outlet Premium é uma montra comercial independente, com domínio, identidade visual e seleção de produtos próprios, remunerada por comissões sobre vendas. O objetivo comercial é a revenda por intermediação, sem assumir o papel contratual de vendedor de bens perante o consumidor, sem comprar ou adiantar stock e sem receber diretamente os pagamentos dos clientes.
+Decisão expressa do proprietário em 09/12/2026: substituir o anterior modelo de intermediação por comissão por venda a retalho de marcas originais, com fornecimento B2B a preço líquido/grossista, margem comercial própria e checkout na nossa loja. O Outlet Premium assume a posição contratual de vendedor perante o consumidor, incluindo cobrança, faturação, atendimento, trocas, devoluções, reembolsos, garantias e reclamações. O fornecedor permanece responsável pelas suas obrigações B2B e pela expedição contratada.
 
-- Procurar plataformas de comércio integrado (Embedded Commerce / Embedded Marketplace) que já disponham de redes comerciais de fornecedores, catálogos autorizados e operação de venda montada. Não criar um marketplace de raiz nem depender da negociação individual com cada fornecedor como estratégia prioritária.
-- Trabalhar com marcas originais conhecidas e reconhecidas no mercado-alvo, incluindo perfumaria de marcas conhecidas, dentro das sete categorias Casual & Lifestyle aprovadas. Selecionar oportunidades Outlet genuínas, sem exigir fim de coleção.
-- O cliente seleciona os produtos e conclui a compra na montra Outlet Premium através do checkout integrado do parceiro, sem ser encaminhado para navegar na loja do fornecedor. Aceitam-se dois modelos: pagamento recebido pelo fornecedor ou pagamento recebido e liquidado pela plataforma intermediária. Em nenhum deles o Outlet Premium recebe diretamente o dinheiro do cliente.
-- O fornecedor ou marketplace parceiro deve assumir contratualmente a operação comercial: cobrança, faturação ao consumidor, gestão de stock e encomendas, expedição, atendimento pós-venda, trocas, devoluções, reembolsos, garantias e reclamações relativas aos produtos. A identidade do vendedor efetivo, as condições de venda e os contactos de assistência devem ser disponibilizados ao consumidor antes da compra, conforme a legislação aplicável, e constar das comunicações da encomenda. Validar o enquadramento jurídico e as responsabilidades remanescentes do Outlet Premium antes do lançamento; a integração de checkout não elimina automaticamente obrigações legais.
-- O Outlet Premium concentra-se na montra, seleção de produtos, marketing, angariação de clientes e recebimento de comissões verificáveis.
+- Operar uma loja independente, com domínio e identidade próprios, sem redirecionar o comprador para lojas de terceiros. O checkout e o prestador de pagamentos serão selecionados posteriormente; não é necessário que o fornecedor disponibilize o seu checkout.
+- Importar catálogos B2B autorizados com preços líquidos de fornecimento, stock, variantes, EAN/GTIN, referências, imagens e dados de produto. Comprar ao fornecedor apenas depois da venda, por unidade, sem compra antecipada de stock, sem armazém próprio como requisito de arranque e com expedição direta ao consumidor.
+- Definir os preços finais e as margens por produto, marca e categoria, respeitando condições legais e contratuais. Não depender de comissões de afiliação; a remuneração é a margem comercial entre a receita da venda e os custos efetivos. Não inflacionar preços anteriores, preços recomendados ou descontos; manter referências de preço verificáveis e cumprir as regras de anúncios de redução de preços.
+- Selecionar produtos originais reconhecidos, de qualidade, com proveniência verificável, autorização de comercialização e oportunidade real face aos preços concorrentes. Manter as sete categorias da secção 2 e a exclusão de desporto.
+- Confirmar a regularização da atividade comercial, obrigações fiscais/IVA e faturação, regras de defesa do consumidor, segurança dos produtos, tratamento de dados e obrigações transfronteiriças antes do lançamento. Prever capital de tesouraria para pagamentos a fornecedores antes da liquidação do prestador de pagamentos, reembolsos e contingências; a ausência de stock próprio não elimina a necessidade de tesouraria.
+- Negociar devoluções físicas diretamente ao fornecedor sempre que possível, incluindo etiquetas, morada, prazos, reembolso B2B, artigos defeituosos e custos de transporte. O Outlet Premium conserva a responsabilidade legal perante o consumidor mesmo quando delega a logística.
 
-### 3.1. Regras de seleção de plataformas
+### 3.1. Regras obrigatórias de seleção de fornecedores
 
-- Priorizar redes comerciais profissionais já integradas, com adesão autónoma, pouca burocracia, acesso transparente aos catálogos e às condições comerciais, integração autorizada num site próprio e atualização automática de preços, stocks e encomendas.
-- Procurar adesão, checkout e integração em produção sem custos fixos obrigatórios nem investimento inicial; privilegiar remuneração da plataforma por vendas realizadas. Qualquer exceção com custos fixos exige autorização expressa do proprietário.
-- Avaliar comissões líquidas efetivas, incluindo produtos Outlet e promocionais, atribuição das vendas, taxas, devoluções e prazos de pagamento. Priorizar remuneração comercial rentável; não confundir percentagens anunciadas com comissões efetivamente recebidas.
-- Excluir Awin, afiliação convencional que redirecione para a loja do comerciante, dropshipping tradicional que nos obrigue a ser vendedor, e soluções que imponham gestão direta de pagamentos ou pós-venda pelo Outlet Premium.
-- Independência tecnológica: Shopify não é uma prioridade nem um requisito. Buy Button, API, SDK, checkout incorporado ou solução equivalente são aceites apenas se cumprirem integralmente o modelo comercial definido.
-- Investigar operadores reais e respetivas redes de fornecedores, comparar documentação contratual, custos, catálogo ativo, marcas, comissões e mercados de entrega. Não considerar uma plataforma aprovada com base apenas em publicidade, logótipos ou deteção técnica. Confirmar autorização de utilização do catálogo e integração, condições comerciais, fluxo de pagamento e devoluções antes de implementar ou contratar.
-- Concentrar a investigação nas plataformas que cumpram os requisitos. Não dispersar por soluções incompatíveis nem abrir múltiplas contas sem necessidade.
+- Zero mensalidades, anuidades, inscrições pagas, licenças de catálogo/API obrigatórias ou depósitos de adesão. Uma promoção temporariamente gratuita ou reembolso condicionado ao volume não equivale a gratuitidade permanente. Não contratar serviços com custos fixos sem autorização expressa e específica do proprietário.
+- Admitir custos variáveis de aquisição do produto e expedição por encomenda, transparentes e incorporados na análise de rentabilidade. Identificar separadamente outras taxas por pedido ou transação; não assumir a sua aceitação automática.
+- Priorizar expedição unitária direta ao consumidor (dropshipping de marcas originais a preço grossista), com embalagem neutra ou autorizada, tracking e níveis de serviço verificáveis. Excluir lotes obrigatórios, encomendas mínimas incompatíveis com uma venda unitária, expedição apenas para o armazém do retalhista e necessidade de comprar stock antecipadamente.
+- Trabalhar preferencialmente com stock localizado na UE, mas estudar fornecedores e destinos mundiais mediante validação de portes, direitos, impostos, prazos e restrições de distribuição. A preferência pela UE não constitui escolha do mercado de lançamento.
+- Exigir autorização de catálogo e imagens, atualização automática de preços e stocks (API, CSV, XML, JSON, SFTP ou equivalente), identificação de variantes, possibilidade de encomenda automatizada e confirmação de disponibilidade e custo total antes da venda.
+- Excluir Awin, afiliação convencional e modelos com redirecionamento para o comerciante. Não é necessário contratar Shopify, Mirakl ou qualquer tecnologia de marketplace. Não construir um marketplace de raiz.
+- Não aprovar fornecedores com base em publicidade, registo gratuito isolado, descontos anunciados ou nomes de marcas. Validar condições de produção, origem e autenticidade, cobertura, preço B2B por referência, transporte, devoluções e integração antes de abrir vendas.
+
+### 3.2. Motor de preços e rentabilidade
+
+- Manter o preço B2B original do fornecedor e o preço final de venda em campos distintos. Comparar ofertas equivalentes por EAN/GTIN, referência, variante, condição, stock e origem.
+- Selecionar o fornecedor elegível com melhor custo total e fiabilidade, não necessariamente o menor preço de catálogo. Considerar o custo líquido do artigo, portes, taxas, impostos não recuperáveis, publicidade, devoluções e risco de indisponibilidade.
+- Definir regras de margem por categoria e produto e limites mínimos de contribuição; atualizar automaticamente após alterações de catálogo e bloquear artigos sem margem, sem stock ou sem autorização de venda. Nunca aumentar artificialmente referências de preços ou criar descontos fictícios.
+- Validar a competitividade contra preços efetivamente praticados no mercado-alvo. Antes de escolher fornecedores, procurar comparar pelo menos 100 referências equivalentes, quando os catálogos autorizados estiverem acessíveis. Não confundir margem bruta, margem de contribuição e lucro líquido.
 
 ## 4. Seleção de mercados e fornecedores
 
-Estudar Europa (UE e restantes países europeus) e resto do mundo, incluindo cidades com potencial. Comparar poder de compra, crescimento da procura, concorrência, qualidade e diferenciação, comissões, custos de aquisição de clientes, stock regional, prazos, portes, impostos e devoluções. Validar condições comerciais e autorização de catálogo, atualização de stock e tracking antes do lançamento.
+Estudar Europa (UE e restantes países europeus) e resto do mundo, incluindo cidades com potencial. Comparar poder de compra, procura, concorrência, qualidade e diferenciação, margens, custos de aquisição de clientes, stock regional, prazos, portes, impostos e devoluções. Não existe ainda mercado-piloto aprovado.
 
-### 4.1. Registo de investigação — 09/12/2026
+### 4.1. Outlet Premium — seleção dos cinco fornecedores grossistas (09/12/2026)
 
-- [Relatório de fornecedores, checkout integrado e mercados](research/2026-12-09-fornecedores-outlet-premium.md).
-- [Triagem integral dos 243 domínios da amostra original](research/2026-12-09-triagem-243.csv): 22 categorias relevantes, 25 nichos inicialmente por apurar, 196 fora do núcleo pela classificação original. Zero fornecedores integralmente aprovados.
-- Nesta investigação, aplicar prioridade a marcas conhecidas e reconhecidas (incluindo perfumes), produtos originais e oportunidades Outlet genuínas; excluir desporto.
-- Procurar checkout incorporado na nossa montra, sem redirecionar para a loja do comerciante, pagamento ao fornecedor ou à plataforma intermediária (nunca diretamente ao Outlet Premium) e comissão verificável, independentemente da tecnologia. Identificar legalmente o vendedor ao consumidor antes da compra; validar catálogo, stock, portes, impostos, devoluções e tracking. A investigação anterior é histórica e fica subordinada às regras definitivas da secção 3.
-- Pistas comerciais: Ditano (Itália), Jeans Mate (Japão), Caterpillar Chile (apenas casual), Rockford Collection (EUA, secundário). Firmly, EmbedUp e Shoppable são pistas de integração, não comerciantes aprovados.
-- Prioridades de investigação: UE (Itália, estudar Portugal/Espanha como destinos), EUA e Japão; Chile secundário. Não há ainda países aprovados para lançamento. Não iniciar implementação nem assumir adesão comercial antes de validação.
+Seleção autorizada pelo proprietário para investigação, não aprovação comercial. As condições abaixo foram verificadas nas páginas públicas indicadas; preços, prazos e elegibilidade dependem de validação contratual. Nenhuma conta foi criada nem serviço contratado.
 
-### 4.2. Referências para estudo futuro
+| Prioridade | Fornecedor | Origem/rede | Categorias relevantes | Custos fixos | Estado |
+|---|---|---|---|---|---|
+| 1 | [STORK](https://stork.inc/online-retailers) | Rede internacional | Moda casual premium, calçado, malas, acessórios, beleza e joalharia | Sem pagamento inicial anunciado para retalhistas; confirmar inexistência de subscrição no contrato | Prioritário, condicionado |
+| 2 | [Styliafoe](https://www.styliafoe.com/en/subscription_landing_d) | Itália | Moda casual, calçado, malas e acessórios de marca | Programa dropshipping anuncia zero inscrição, anuidade e manutenção; operação atual por validar | Condicionado |
+| 3 | [BTSWholesaler](https://www.btswholesaler.com/) | Espanha | Perfumaria de marca | Sem taxas mensais de plataforma, acesso ou manutenção; confirmar restantes condições de adesão | Prioritário |
+| 4 | [StockFashion24](https://stockfashion24.com/dropshipping) | Rede logística europeia, sobretudo Itália e Espanha | Moda casual, calçado e acessórios | Gratuito até 31/01/2027; depois 29,90 EUR/mês + IVA na página atual; versão anterior indicava 49,90 EUR/mês | Excluído nas condições publicadas: mensalidade e envio consolidado ao retalhista |
+| 5 | [WWT / DropshippingB2B](https://dropshippingb2b.com/services) | Itália | Relógios, joalharia e óculos | 100 EUR/mês, sem IVA, para dropshipping; eventual recuperação condicionada a volume; plano de dados 50 EUR/mês | Excluído nas condições publicadas: subscrição |
 
-- **Fanatics / Fanatics Cloud Commerce** — referência de operação comercial delegada, a estudar futuramente. Exemplo: [loja oficial da Fórmula 1](https://f1store.formula1.com/), com checkout na montra e Fanatics como vendedor responsável pela cobrança, expedição, devoluções e pós-venda. A remuneração das parcerias deste tipo é negociada; comissão exata, custos, acesso de empresas independentes e catálogo de marcas elegíveis não comprovados. Não confundir com o programa convencional de afiliação por links. Esta referência não constitui aprovação de fornecedor nem alteração das categorias do projeto ou da exclusão de desporto. [Auditoria Fanatics](research/2026-12-09-fanatics-f1-checkout.md).
+### 4.2. Expedição, tracking e devoluções dos cinco fornecedores
 
-### 4.3. Outlet Premium — operadores europeus e respetivos marketplaces — 09/12/2026
+**STORK** — O fornecedor envia diretamente ao consumidor usando etiqueta pré-paga da STORK; tracking retorna ao retalhista. A STORK anuncia devoluções encaminhadas ao fornecedor e janela gerida de 30 dias, sujeita ao contrato. Preços de transporte, origem efetiva por SKU, países de entrega, prazos, impostos e responsável pelos portes de retorno por confirmar. Integração API/SFTP/EDI. O retalhista vende no próprio checkout e liquida o custo líquido acordado. Fontes: [programa retalhista](https://stork.inc/online-retailers), [modelo comercial](https://stork.inc/), [devoluções](https://stork.inc/blog-posts/luxury-dropship-returns-process).
 
-Registo de investigação autorizado pelo proprietário. Lista de marketplaces, clubes de vendas privadas e retalhistas multimarcas a estudar como potenciais redes comerciais ou referências de montra. A inclusão nesta lista não confirma atividade atual em todos os mercados, autorização de catálogo, checkout integrado externo, comissões, custos ou elegibilidade comercial.
+**Styliafoe** — O programa dropshipping anuncia expedição expressa com tracking, sem mínimos ou taxas fixas. A FAQ grossista indica preparação/expedição média de 48 horas após pagamento, UPS e possibilidade de consultar outras transportadoras; artigos Selection podem sair semanalmente. Os portes dependem do destino. A FAQ grossista exige 200 EUR na primeira compra e 500 EUR nas seguintes, e em certas modalidades prevê devolução em oito dias com crédito em conta. Não extrapolar essas regras para o dropshipping: confirmar operação ativa, expedição direta de uma unidade, tarifas, embalagem, destinos e condições específicas de devolução; não aprovar se incompatível. Fontes: [programa dropshipping](https://www.styliafoe.com/en/subscription_landing_d), [FAQ](https://www.styliafoe.com/en/faq).
 
-| Nº | Operador / loja | País de origem ou mercado de referência | Marketplace / plataforma | Especialização |
-|---:|---|---|---|---|
-| 1 | [Secret Sales](https://www.secretsales.com/) | Reino Unido | Secret Sales v2 / Mirakl anterior | Moda premium e beleza |
-| 2 | [Dress-for-less](https://www.dress-for-less.de/) | Alemanha | Secret Sales v2 | Moda Outlet |
-| 3 | [Afound](https://www.afound.com/) | Suécia | Secret Sales v2 | Moda e lifestyle |
-| 4 | [Dreivip](https://www.dreivip.com/) | Espanha | Secret Sales v2 | Marcas Outlet |
-| 5 | [Otrium](https://www.otrium.com/) | Países Baixos | Marketplace próprio Otrium | Excedentes de marcas premium |
-| 6 | [BestSecret](https://www.bestsecret.com/) | Alemanha | Mirakl | Premium e luxo |
-| 7 | [Veepee](https://www.veepee.fr/) | França | Brandsplace / PinkConnect | Vendas privadas |
-| 8 | [Privalia](https://www.privalia.com/) | Espanha | Brandsplace / PinkConnect | Outlet multimarcas |
-| 9 | [Showroomprivé](https://www.showroomprive.pt/) | França | Mirakl / SRP Marketplace | Moda, joalharia e perfumaria |
-| 10 | [Beauté Privée](https://www.beauteprivee.fr/) | França | Showroomprivé Group — tecnologia específica por confirmar | Beleza e perfumaria |
-| 11 | [SaldiPrivati](https://www.saldiprivati.com/) | Itália | Showroomprivé Group — tecnologia específica por confirmar | Vendas privadas |
-| 12 | [The Bradery](https://thebradery.com/pt/) | França | Shopify + Garnet Marketplace | Moda premium |
-| 13 | [Première](https://www.premiere.club/) | França | Symmetric / The Bradery — tecnologia específica por confirmar | Moda de luxo |
-| 14 | [ClubeFashion](https://www.clubefashion.com/) | Portugal | Mirakl — identificação histórica | Outlet multimarcas |
-| 15 | [Lounge by Zalando](https://www.zalando-lounge.de/) | Alemanha | Plataforma própria Zalando | Moda e acessórios |
-| 16 | [Outletcity](https://www.outletcity.com/) | Alemanha | Tradebyte TB.Market | Premium e luxo |
-| 17 | [THE OUTNET](https://www.theoutnet.com/) | Reino Unido | Plataforma própria | Luxo e designers |
-| 18 | [YOOX](https://www.yoox.com/) | Itália | Mirakl / YOOX | Moda de designers |
-| 19 | [Shopla Outlet](https://outlet.shopla.co/) | Suíça | Shopify + Shopla Marketplace | Outlet de comerciantes Shopify |
+**BTSWholesaler** — Entrega direta B2C dentro da UE, sem mínimo. Preparação geralmente 24–48 horas e transporte estimado 3–6 dias úteis, dependente de destino e transportadora. Embalagem neutra, guia sem preços e com possibilidade de logótipo do Outlet Premium; tracking enviado ao retalhista. API permite consultar stock e preços, criar pedidos, consultar tracking e calcular portes por peso e destino. Confirmar tarifas reais para o mercado escolhido, limitações de transporte de perfumes e devoluções. Dropshipping fora da UE não disponível segundo a FAQ. Fontes: [FAQ](https://www.btswholesaler.com/en/site/faq), [API](https://www.btswholesaler.com/en/site/api), [condições](https://api.btswholesaler.com/en/terms-and-conditions1).
 
-Prioridade de investigação: Secret Sales Group (incluindo as montras do grupo Dress-for-less, Afound e Dreivip, sujeitas a validação de atividade), Otrium e restantes redes de marcas. Distinguir montras pertencentes ao próprio grupo de montras de operadores independentes autorizados. Confirmar se existe adesão externa, catálogo autorizado, checkout incorporado, cobrança e pós-venda pelo parceiro, comissão líquida verificável e ausência de custos fixos obrigatórios. Shopla Outlet fica apenas como referência caso o checkout redirecione para o comerciante.
+**StockFashion24** — A página do serviço indica consolidação de encomendas e envio semanal ao armazém do retalhista, não expedição unitária direta ao consumidor. Centros logísticos sobretudo em Itália e Espanha; DHL, FedEx, TNT e UPS; portes variáveis por volume/peso e destino. Nas vendas grossistas gerais, mínimo 300 EUR sem IVA/portes salvo acordo diferente, processamento até três dias úteis após pagamento. Serviço de catálogo e API com mensalidade após promoção. Excluído até demonstrar modalidade permanente sem custos fixos e expedição direta unitária. Fontes: [dropshipping e preços](https://stockfashion24.com/dropshipping), [FAQ](https://stockfashion24.com/faqs), [condições](https://stockfashion24.com/terms-and-conditions).
 
-Nenhum operador desta lista fica aprovado pela sua inclusão. Mantêm-se integralmente as regras da secção 3 e as categorias e exclusões da secção 2. Não iniciar implementação, contratação ou abertura de contas com base neste levantamento.
+**WWT** — Expedição direta ao consumidor pelo serviço DropshippingB2B, através de logística contratada. Tarifas-base publicadas de preparação e expedição por artigo: Itália 10,40 EUR; Europa Ocidental incluindo Portugal e Espanha 16,40 EUR; Europa Oriental 17,90 EUR; Reino Unido/Suíça/EUA/Canadá 24,90 EUR; Japão e determinados destinos 33,90 EUR. Validar IVA, suplementos, cobertura e preços efetivos. Preparação conforme disponibilidade: 24 horas para stock rápido, em média 3–5 dias úteis para stock externo ou até 10 dias úteis para encomenda à marca; acresce trânsito. Plano de dropshipping pago: 100 EUR/mês, sem IVA; reembolso condicionado a volume não é gratuitidade inicial. Excluído por custo fixo. Fontes: [serviços e subscrições](https://dropshippingb2b.com/services), [loja de subscrições](https://dropshippingb2b.com/shop), [logística e tarifas](https://dropshippingb2b.com/it/logistica), [FAQ](https://dropshippingb2b.com/it/faq), [WWT](https://www.wwt.it/en/info/Dropshipping/267).
 
-### 4.4. Plataformas tecnológicas e redes comerciais a investigar
+### 4.3. Prioridades e condições de aprovação
 
-| Plataforma | País de origem | Website |
-|---|---|---|
-| Secret Sales Group | Reino Unido | [secretsales.com](https://www.secretsales.com/) |
-| Mirakl | França | [mirakl.com](https://www.mirakl.com/) |
-| Tradebyte | Alemanha | [tradebyte.com](https://www.tradebyte.com/) |
-| Garnet Marketplace | França | [garnetmarketplace.com](https://garnetmarketplace.com/) |
-| Brandsplace / PinkConnect | França | [veepee.com](https://www.veepee.com/) |
-| ChannelEngine | Países Baixos | [channelengine.com](https://www.channelengine.com/) |
-| Rithum | Estados Unidos | [rithum.com](https://www.rithum.com/) |
-| Shopify | Canadá | [shopify.com](https://www.shopify.com/) |
-| Otrium | Países Baixos | [otrium.com](https://www.otrium.com/) |
+Concentrar a investigação em STORK para moda premium, BTSWholesaler para perfumaria e Styliafoe apenas após confirmação do serviço gratuito e unitário. StockFashion24 e WWT permanecem registados para justificar a exclusão, não para contratação. Não existe ainda um fornecedor integralmente aprovado nem uma classificação definitiva por preço grossista: faltam catálogos B2B autorizados comparáveis, tabelas de transporte, condições de devolução e validação comercial.
 
-Distinguir tecnologia de operação de marketplace (por exemplo, Mirakl, Tradebyte TB.Market, Garnet), integradores de catálogos e encomendas (por exemplo, ChannelEngine e Rithum) e operadores com redes comerciais próprias. A identificação de uma tecnologia num operador não implica acesso externo à sua rede de fornecedores nem confirmação de que a tecnologia continua em produção. Secret Sales v2 é a integração comercial identificada para várias montras do grupo, não uma oferta white label externa comprovada.
+Para cada parceiro, obter preço B2B, EAN, stock, autorização de imagens e revenda, custo de transporte por país/código postal/peso, prazo de preparação e trânsito, tracking, expedição neutra, morada de devolução, regras e custos B2B, reembolso, autenticidade e condições de acesso ao catálogo sem taxas fixas. Simular margem com portes reais e verificar o fluxo completo de encomenda e devolução antes do lançamento.
 
-Referências técnicas para aprofundamento:
-- [ChannelEngine — Secret Sales v2](https://support.channelengine.com/hc/en-us/articles/38834996440349-Secret-Sales-v2-marketplace-guide).
-- [Tradebyte — estudo de caso Outletcity](https://www.tradebyte.com/en/retailers/retailer-success-stories/how-outletcity-expanded-its-brand-ecosystem-through-a-curated-marketplace/).
-- [Garnet Marketplace — estudo de caso The Bradery](https://garnetmarketplace.com/case-studies/the-bradery.html).
+### 4.4. Investigação histórica — modelo anterior
 
-Objetivo: estudar estas redes e soluções para determinar quais permitem montras independentes com catálogo autorizado, checkout incorporado, operação comercial delegada, comissão líquida verificável e ausência de custos fixos obrigatórios, conforme a secção 3. Priorizar Tradebyte, Mirakl, Garnet Marketplace e Secret Sales Group para esclarecer o modelo comercial, sem excluir as restantes pistas. Nenhuma plataforma está aprovada; os vínculos tecnológicos, a sua atualidade e as condições comerciais devem ser validados antes de qualquer contratação ou implementação.
+A pesquisa anterior sobre checkout delegado, afiliação, os 19 operadores europeus e as nove plataformas tecnológicas deixa de ser uma instrução comercial ativa. Conserva-se no histórico Git, incluindo a [versão anterior com os operadores e marketplaces](https://github.com/martaxi-boss/outlet-premium/blob/30d508505ca7a975dc5629aacb21d31c081dedb5/BOOTSTRAP.md). Os relatórios existentes não são eliminados: [fornecedores e mercados](research/2026-12-09-fornecedores-outlet-premium.md), [triagem dos 243 domínios](research/2026-12-09-triagem-243.csv), [referência histórica Fanatics](research/2026-12-09-fanatics-f1-checkout.md). Podem servir como referências de design, mercado e preços, mas ficam subordinados ao novo modelo grossista.
 
 ## 5. Estado e próximos passos
 
-- Conceito e categorias: definidos.
-- Países, cidades, comerciantes e primeiro mercado-piloto: por selecionar mediante evidência.
-- Investigar e comparar mercados e fornecedores antes de escolher o projeto-piloto.
-- Não iniciar a implementação da loja antes de validar o modelo comercial e logístico.
-- Expansão futura: várias montras independentes por mercado ou nicho, após validação do primeiro piloto.
+- Conceito Casual & Lifestyle, sete categorias e exclusão de desporto: mantidos.
+- Modelo comercial: retalho independente com margem própria, fornecimento grossista sem stock antecipado, checkout próprio e responsabilidade comercial perante o consumidor.
+- Fornecedores: cinco investigados; três candidatos condicionados, dois excluídos nas condições publicadas; zero aprovados integralmente.
+- Validar enquadramento legal e fiscal, tesouraria, catálogos, preços, expedição, devoluções e rentabilidade; selecionar mercado-piloto com evidência.
+- Não iniciar implementação em produção, contratar serviços ou criar contas sem autorização e validação comercial. Expansão futura para várias montras independentes depois do piloto.
 
 Este documento fixa as decisões atuais; alterações de âmbito devem ser expressamente acordadas. Não incluir credenciais nem dados comerciais confidenciais neste repositório público.
 
