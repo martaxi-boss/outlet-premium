@@ -1,0 +1,41 @@
+# OUTLET PREMIUM — BOOTSTRAP
+
+Registo de decisões comerciais — 2026-12-09.
+
+## 1. Identidade e posicionamento
+
+- Segmento: **Outlet Premium**.
+- Primeiro nicho a estudar: **Casual & Lifestyle**, para homem e mulher.
+- Proposta de valor: produtos de qualidade a preços de oportunidade, sem competir pelo preço mais baixo.
+- Três pilares: excedentes de stock de qualidade, fim de coleção e oportunidades com descontos reais e verificáveis.
+- Privilegiar marcas originais, diferenciadas, qualidade dos materiais e uma seleção comercial coerente.
+
+## 2. Categorias aprovadas
+
+1. Moda masculina casual.
+2. Moda feminina casual.
+3. Calçado casual (sapatos, botas, mocassins e semelhantes).
+4. Malas, carteiras e artigos em pele.
+5. Joalharia.
+6. Perfumaria.
+7. Acessórios de moda (cintos, óculos, relógios e lenços).
+
+**Exclusão expressa:** não misturar moda desportiva, calçado de competição, fitness ou equipamentos destinados à prática de desporto. Um eventual Outlet Premium desportivo será um projeto independente.
+
+## 3. Modelo comercial pretendido
+
+Montras independentes, sem loja Shopify própria, sem stock próprio e sem gestão direta de pagamentos ou expedição. Privilegiar o Buy Button do comerciante ou integração equivalente autorizada, com checkout do comerciante e atribuição verificável de comissões. O comerciante deverá gerir encomendas, envios e devoluções segundo o acordo comercial. Não assumir que um programa de afiliados ou a deteção de Buy Button comprova autorização de integração externa.
+
+## 4. Seleção de mercados e fornecedores
+
+Estudar Europa (UE e restantes países europeus) e resto do mundo, incluindo cidades com potencial. Comparar poder de compra, crescimento da procura, concorrência, qualidade e diferenciação, comissões, custos de aquisição de clientes, stock regional, prazos, portes, impostos e devoluções. Validar condições comerciais e autorização de catálogo, atualização de stock e tracking antes do lançamento.
+
+## 5. Estado e próximos passos
+
+- Conceito e categorias: definidos.
+- Países, cidades, comerciantes e primeiro mercado-piloto: por selecionar mediante evidência.
+- Investigar e comparar mercados e fornecedores antes de escolher o projeto-piloto.
+- Não iniciar a implementação da loja antes de validar o modelo comercial e logístico.
+- Expansão futura: várias montras independentes por mercado ou nicho, após validação do primeiro piloto.
+
+Este documento fixa as decisões atuais; alterações de âmbito devem ser expressamente acordadas. Não incluir credenciais nem dados comerciais confidenciais neste repositório público.
