@@ -56,6 +56,10 @@ Estudar Europa (UE e restantes países europeus) e resto do mundo, incluindo cid
 - Pistas comerciais: Ditano (Itália), Jeans Mate (Japão), Caterpillar Chile (apenas casual), Rockford Collection (EUA, secundário). Firmly, EmbedUp e Shoppable são pistas de integração, não comerciantes aprovados.
 - Prioridades de investigação: UE (Itália, estudar Portugal/Espanha como destinos), EUA e Japão; Chile secundário. Não há ainda países aprovados para lançamento. Não iniciar implementação nem assumir adesão comercial antes de validação.
 
+### 4.2. Referências para estudo futuro
+
+- **Fanatics / Fanatics Cloud Commerce** — referência de operação comercial delegada, a estudar futuramente. Exemplo: [loja oficial da Fórmula 1](https://f1store.formula1.com/), com checkout na montra e Fanatics como vendedor responsável pela cobrança, expedição, devoluções e pós-venda. A remuneração das parcerias deste tipo é negociada; comissão exata, custos, acesso de empresas independentes e catálogo de marcas elegíveis não comprovados. Não confundir com o programa convencional de afiliação por links. Esta referência não constitui aprovação de fornecedor nem alteração das categorias do projeto ou da exclusão de desporto. [Auditoria Fanatics](research/2026-12-09-fanatics-f1-checkout.md).
+
 ## 5. Estado e próximos passos
 
 - Conceito e categorias: definidos.
