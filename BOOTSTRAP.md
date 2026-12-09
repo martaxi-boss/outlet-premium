@@ -39,3 +39,9 @@ Estudar Europa (UE e restantes países europeus) e resto do mundo, incluindo cid
 - Expansão futura: várias montras independentes por mercado ou nicho, após validação do primeiro piloto.
 
 Este documento fixa as decisões atuais; alterações de âmbito devem ser expressamente acordadas. Não incluir credenciais nem dados comerciais confidenciais neste repositório público.
+
+## 6. Regra permanente — proteção do BOOTSTRAP
+
+O `BOOTSTRAP.md` é o documento de referência obrigatório do projeto e deve ser consultado antes de iniciar ou retomar qualquer trabalho.
+
+**É proibido alterar, acrescentar, remover, substituir, renomear ou eliminar este documento sem autorização prévia, expressa e específica do proprietário do projeto.** Esta regra aplica-se a assistentes, agentes, automatizações e colaboradores, incluindo durante auditorias, higienizações, reorganizações e atualizações. Antes de qualquer alteração, apresentar ao proprietário a proposta e aguardar a sua autorização. Uma autorização para executar outros trabalhos não constitui autorização para modificar o BOOTSTRAP. A própria regra de proteção só pode ser alterada mediante autorização expressa do proprietário.
