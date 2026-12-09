@@ -23,17 +23,25 @@ Registo de decisões comerciais — 2026-12-09.
 
 **Exclusão expressa:** não misturar moda desportiva, calçado de competição, fitness ou equipamentos destinados à prática de desporto. Um eventual Outlet Premium desportivo será um projeto independente.
 
-## 3. Modelo comercial pretendido
+## 3. Modelo comercial definitivo — parceiro de vendas com checkout integrado
 
-Montras independentes, sem loja Shopify própria, sem stock próprio e sem gestão direta de pagamentos ou expedição. Privilegiar o Buy Button do comerciante ou integração equivalente autorizada, com checkout do comerciante e atribuição verificável de comissões. O comerciante deverá gerir encomendas, envios e devoluções segundo o acordo comercial. Não assumir que um programa de afiliados ou a deteção de Buy Button comprova autorização de integração externa.
+O Outlet Premium é uma montra comercial independente, com domínio, identidade visual e seleção de produtos próprios, remunerada por comissões sobre vendas. O objetivo comercial é a revenda por intermediação, sem assumir o papel contratual de vendedor de bens perante o consumidor, sem comprar ou adiantar stock e sem receber diretamente os pagamentos dos clientes.
 
-### 3.1. Pesquisa prioritária de fornecedores — Shopify Buy Button
+- Procurar plataformas de comércio integrado (Embedded Commerce / Embedded Marketplace) que já disponham de redes comerciais de fornecedores, catálogos autorizados e operação de venda montada. Não criar um marketplace de raiz nem depender da negociação individual com cada fornecedor como estratégia prioritária.
+- Trabalhar com marcas originais conhecidas e reconhecidas no mercado-alvo, incluindo perfumaria de marcas conhecidas, dentro das sete categorias Casual & Lifestyle aprovadas. Selecionar oportunidades Outlet genuínas, sem exigir fim de coleção.
+- O cliente seleciona os produtos e conclui a compra na montra Outlet Premium através do checkout integrado do parceiro, sem ser encaminhado para navegar na loja do fornecedor. Aceitam-se dois modelos: pagamento recebido pelo fornecedor ou pagamento recebido e liquidado pela plataforma intermediária. Em nenhum deles o Outlet Premium recebe diretamente o dinheiro do cliente.
+- O fornecedor ou marketplace parceiro deve assumir contratualmente a operação comercial: cobrança, faturação ao consumidor, gestão de stock e encomendas, expedição, atendimento pós-venda, trocas, devoluções, reembolsos, garantias e reclamações relativas aos produtos. A identidade do vendedor efetivo, as condições de venda e os contactos de assistência devem ser disponibilizados ao consumidor antes da compra, conforme a legislação aplicável, e constar das comunicações da encomenda. Validar o enquadramento jurídico e as responsabilidades remanescentes do Outlet Premium antes do lançamento; a integração de checkout não elimina automaticamente obrigações legais.
+- O Outlet Premium concentra-se na montra, seleção de produtos, marketing, angariação de clientes e recebimento de comissões verificáveis.
 
-- Identificar comerciantes e fornecedores Outlet Premium em todo o mundo que já utilizem o **Shopify Buy Button** (botão de compra integrável em sites externos), ou que disponibilizem esse canal para parceiros. Utilizar os diretórios de deteção desta tecnologia como ponto de partida, separando Europa e resto do mundo.
-- Filtrar os comerciantes que aceitem expressamente a integração em montras comerciais independentes, sem exigir uma loja Shopify própria ao Outlet Premium.
-- Validar a autorização de utilização do catálogo, a atualização de preços e stock, o checkout do comerciante, a atribuição de comissões e as condições de shipping e devoluções por mercado.
-- Distinguir deteção técnica de Buy Button, autorização comercial e tracking de comissões efetivamente validado. Não considerar um fornecedor aprovado sem confirmação destas condições.
-- Privilegiar o Shopify Buy Button; admitir integrações equivalentes autorizadas que respeitem o mesmo modelo comercial.
+### 3.1. Regras de seleção de plataformas
+
+- Priorizar redes comerciais profissionais já integradas, com adesão autónoma, pouca burocracia, acesso transparente aos catálogos e às condições comerciais, integração autorizada num site próprio e atualização automática de preços, stocks e encomendas.
+- Procurar adesão, checkout e integração em produção sem custos fixos obrigatórios nem investimento inicial; privilegiar remuneração da plataforma por vendas realizadas. Qualquer exceção com custos fixos exige autorização expressa do proprietário.
+- Avaliar comissões líquidas efetivas, incluindo produtos Outlet e promocionais, atribuição das vendas, taxas, devoluções e prazos de pagamento. Priorizar remuneração comercial rentável; não confundir percentagens anunciadas com comissões efetivamente recebidas.
+- Excluir Awin, afiliação convencional que redirecione para a loja do comerciante, dropshipping tradicional que nos obrigue a ser vendedor, e soluções que imponham gestão direta de pagamentos ou pós-venda pelo Outlet Premium.
+- Independência tecnológica: Shopify não é uma prioridade nem um requisito. Buy Button, API, SDK, checkout incorporado ou solução equivalente são aceites apenas se cumprirem integralmente o modelo comercial definido.
+- Investigar operadores reais e respetivas redes de fornecedores, comparar documentação contratual, custos, catálogo ativo, marcas, comissões e mercados de entrega. Não considerar uma plataforma aprovada com base apenas em publicidade, logótipos ou deteção técnica. Confirmar autorização de utilização do catálogo e integração, condições comerciais, fluxo de pagamento e devoluções antes de implementar ou contratar.
+- Concentrar a investigação nas plataformas que cumpram os requisitos. Não dispersar por soluções incompatíveis nem abrir múltiplas contas sem necessidade.
 
 ## 4. Seleção de mercados e fornecedores
 
@@ -44,7 +52,7 @@ Estudar Europa (UE e restantes países europeus) e resto do mundo, incluindo cid
 - [Relatório de fornecedores, checkout integrado e mercados](research/2026-12-09-fornecedores-outlet-premium.md).
 - [Triagem integral dos 243 domínios da amostra original](research/2026-12-09-triagem-243.csv): 22 categorias relevantes, 25 nichos inicialmente por apurar, 196 fora do núcleo pela classificação original. Zero fornecedores integralmente aprovados.
 - Nesta investigação, aplicar prioridade a marcas conhecidas e reconhecidas (incluindo perfumes), produtos originais e oportunidades Outlet genuínas; excluir desporto.
-- Procurar checkout incorporado na nossa montra, sem redirecionar para a loja do comerciante, pagamento ao fornecedor e comissão verificável, independentemente da tecnologia (Buy Button ou equivalente). Identificar legalmente o vendedor ao consumidor antes da compra; validar catálogo, stock, portes, impostos, devoluções e tracking.
+- Procurar checkout incorporado na nossa montra, sem redirecionar para a loja do comerciante, pagamento ao fornecedor ou à plataforma intermediária (nunca diretamente ao Outlet Premium) e comissão verificável, independentemente da tecnologia. Identificar legalmente o vendedor ao consumidor antes da compra; validar catálogo, stock, portes, impostos, devoluções e tracking. A investigação anterior é histórica e fica subordinada às regras definitivas da secção 3.
 - Pistas comerciais: Ditano (Itália), Jeans Mate (Japão), Caterpillar Chile (apenas casual), Rockford Collection (EUA, secundário). Firmly, EmbedUp e Shoppable são pistas de integração, não comerciantes aprovados.
 - Prioridades de investigação: UE (Itália, estudar Portugal/Espanha como destinos), EUA e Japão; Chile secundário. Não há ainda países aprovados para lançamento. Não iniciar implementação nem assumir adesão comercial antes de validação.
 
