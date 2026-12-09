@@ -1,0 +1,18 @@
+# ShopThru — validação documental comercial
+Data: 09/12/2026. Pesquisa pública; nenhuma conta aberta ou compromisso assumido.
+
+## Provas contratuais
+- https://shopthru.com/publisher-terms — cláusulas 1.1.1–1.1.3: adesão sujeita a aceitação; portal privado apresenta programas abertos à participação. Cláusula 2.1.4: participação gratuita na rede. 2.1.5: seleção/incorporação dos materiais na montra do publisher. 3.2–3.3: condições próprias de cada programa e aprovação do anunciante. 6.1–6.5: comissões específicas de cada programa no painel; pagamento normal a partir de GBP 25, após confirmação; pedido inferior tem taxa GBP 5. 4.3: brand bidding sujeito a autorização. 3.4: restrição a contornar a rede. Não confundir adesão gratuita com API de produção gratuita.
+- https://shopthru.com/advertiser-terms — versão indexada mais recente, secções 6–8: taxa de rede de 2,5% da transação cobrada ao anunciante, separada da comissão do publisher; comissão percentual ou fixa, definida na interface; liquidação por PayPal PPCP ou faturação. Versão antiga também apareceu na consulta, com condições diferentes; confirmar versão aplicável na adesão.
+- https://shopthru.com/solutions/publishers e https://shopthru.com/solutions/retailers — checkout sem redirecionamento, merchant of record e PSP do comerciante; encomenda entra no sistema do comerciante.
+
+## Catálogo e acesso
+- https://portal.shopthruapp.com/ — endereço de portal apresentado na demonstração oficial a retalhistas. Página sem conteúdo legível no navegador de pesquisa; não confirmado formulário público para publisher.
+- https://shopthru.com/ — logótipos apresentados: The Conran Shop, iCandy, Scribbler, Harts of Stur, Ocean Bottle, Raleigh, Radley, Soak & Sleep, eBay, Emma Bridgewater, Cupple, Skatehut. Não constituem prova de catálogo ativo ou acesso a todas as marcas. Radley já sinalizou encerramento na investigação anterior.
+- https://uk.linkedin.com/company/shopthru-com — anúncios da própria empresa de entrada de Blue Vanilla e Pink Vanilla (moda feminina acessível), Additional Lengths (cabelo), Forme (acessórios de fitness/hidratação), Cupple (garrafas). Anúncios de integração, não inventário atual. As duas marcas de moda são pistas, não prova de segmento premium reconhecido. Não há demonstração pública de oferta completa de marcas de perfumes, joalharia, malas e restantes categorias.
+- https://shopthru.com/platform/storefronts — montras alojadas e personalizáveis com checkout; não equivalem a API para montra própria.
+- https://shopthru.com/platform/agentconnect — API de execução de encomenda, documentação e sandbox anunciados. O número 2.400+ mostrado na demonstração é ilustrativo; não contar como comerciantes ativos. Página https://shopthru.com/platform/api-integrations não acessível na consulta; não localizada tabela pública de custos API, nem documentação integral pública ou garantia de acesso gratuito em produção.
+
+## Decisão
+Adesão de publisher à rede gratuita comprovada contratualmente; percentagens concretas e programas consultáveis após acesso. Não aprovar a plataforma para lançamento: comissões líquidas de saldos, cobertura do nicho premium, elegibilidade territorial, shipping e custo da API própria não comprovados. Não inventar taxas nem confundir logótipos com programas ativos.
+https://shopthru.com/company/contact — via oficial, escolher publisher/creator; solicitar acesso de avaliação à lista de programas e catálogo, comissão por comerciante e SKU em outlet, cobertura Portugal/UE e outros mercados, custos de API/SDK e de implementação em domínio próprio, documentação e sandbox. Não contratar ou desenvolver antes de aprovação do proprietário. BOOTSTRAP não alterado.
