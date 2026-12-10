@@ -130,7 +130,7 @@ Registo autorizado pelo proprietário para permitir retomar a investigação e o
 | 5 | [Octopia](https://octopia.com/dropshipping/) | Pedido comercial submetido em 10/12/2026; receção confirmada no site | Aguardar contacto da equipa; confirmar acesso B2B e ausência de custos fixos |
 | 6 | [Styliafoe](https://www.styliafoe.com/en/subscription_landing_d) | Registo submetido em 10/12/2026; aguarda verificação dos dados (normalmente 1 a 2 dias úteis, segundo a página de confirmação) | Aguardar validação; confirmar condições atuais do programa gratuito e acesso ao catálogo |
 | 7 | [OnlyBestBrands](https://onlybestbrands.com/) | Pedido comercial submetido em 10/12/2026; receção confirmada no site | Aguardar resposta e obter catálogo profissional, preços líquidos, expedição unitária e confirmação de ausência de custos fixos |
-| 8 | [Stock IT B2B](https://stockitb2b.com/) | Próximo fornecedor | Solicitar acesso ao catálogo B2B; confirmar expedição direta, custos fixos zero e embalagem neutra sem fatura grossista |
+| 8 | [Stock IT B2B](https://stockitb2b.com/) | Conta criada e sessão iniciada em 10/12/2026; área de cliente acessível, sem encomendas | Consultar catálogo e confirmar preços B2B, expedição direta, custos fixos zero, integração e embalagem neutra sem fatura grossista |
 | 9 | Restantes grossistas da investigação | Pendentes | Validar condições, catálogos e preços |
 
 **Identificação pública da MediaMax**, transcrita da imagem enviada pelo proprietário em 10/12/2026:
@@ -151,6 +151,8 @@ A imagem identifica a empresa mas não demonstra, por si só, a ativação da co
 **Styliafoe — atualização de 10/12/2026:** registo submetido pelo proprietário. A imagem de confirmação indica que a equipa verificará a informação fornecida durante o registo; o prazo habitual anunciado é de, no máximo, 1 a 2 dias úteis. A aprovação, acesso efetivo ao catálogo e condições definitivas ainda não estão confirmados. Não repetir o registo enquanto aguarda validação.
 
 **OnlyBestBrands — atualização de 10/12/2026:** formulário de contacto comercial enviado pelo proprietário e receção confirmada pela página. Foi solicitado catálogo, preços grossistas, stock, expedição unitária diretamente ao consumidor pelo fornecedor, integração automática, portes, devoluções e ausência de custos fixos. A página indica também WhatsApp para receber o catálogo ou atualizações. Identificação pública apresentada: Start to end Lda, VAT-PT517398478, Rua de silvarinhos FR D, 4600-703 Amarante, Portugal. Aguardar resposta; pedido recebido não equivale a aprovação, acesso ao catálogo ou confirmação de condições. Avançar para Stock IT B2B sem repetir contactos já efetuados.
+
+**Stock IT B2B — atualização de 10/12/2026:** a imagem da área de cliente confirma sessão iniciada, Portugal como país da morada principal e ausência de encomendas. A página de venda unitária apresentada anteriormente anuncia 2.220 produtos em stock no armazém de Budapeste, sem encomenda mínima. A modalidade de lotes a partir de 100 peças oferece os preços mais baixos anunciados, mas não interessa ao modelo sem aquisição antecipada de stock. Consultar a modalidade unitária para verificar se os preços B2B estão acessíveis e comparar a margem real. Ainda por confirmar: expedição diretamente ao consumidor pelo fornecedor, embalagem neutra sem fatura grossista, custos fixos zero e integração automática autorizada por API/CSV ou equivalente. Não comprar mercadoria nem considerar o fornecedor integralmente aprovado. Não guardar credenciais.
 
 ## 5. Estado e próximos passos
 
