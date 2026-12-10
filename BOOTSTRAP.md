@@ -102,6 +102,21 @@ Para cada parceiro, obter preço B2B, EAN, stock, autorização de imagens e rev
 
 A pesquisa anterior sobre checkout delegado, afiliação, os 19 operadores europeus e as nove plataformas tecnológicas deixa de ser uma instrução comercial ativa. Conserva-se no histórico Git, incluindo a [versão anterior com os operadores e marketplaces](https://github.com/martaxi-boss/outlet-premium/blob/30d508505ca7a975dc5629aacb21d31c081dedb5/BOOTSTRAP.md). Os relatórios existentes não são eliminados: [fornecedores e mercados](research/2026-12-09-fornecedores-outlet-premium.md), [triagem dos 243 domínios](research/2026-12-09-triagem-243.csv), [referência histórica Fanatics](research/2026-12-09-fanatics-f1-checkout.md). Podem servir como referências de design, mercado e preços, mas ficam subordinados ao novo modelo grossista.
 
+### 4.5. Oportunidades para futuras lojas independentes — eletrónica e informática (10/12/2026)
+
+Registo autorizado pelo proprietário das duas descobertas comerciais seguintes, para investigação de futuras lojas independentes a partir dos catálogos disponíveis e das margens reais. Não altera as sete categorias, o posicionamento Casual & Lifestyle ou o estado de aprovação dos fornecedores do Outlet Premium.
+
+| Fornecedor | Origem | Oferta anunciada | Custos fixos | Integração | Estado |
+|---|---|---|---|---|---|
+| [MediaMax](https://www.mediamax.es/pt/mayorista-dropshipper-2) | Espanha | Mais de 5.000 artigos de eletrónica, incluindo telemóveis, tablets, relógios inteligentes, áudio e informática | Serviço anunciado sem custos fixos; confirmar condições completas de adesão e integração | API, CSV | Candidato prioritário para investigação |
+| [DCS](https://dcs.dk/en/page/eu-distributor) | Dinamarca | Mais de 250.000 referências de informática e eletrónica; marcas anunciadas incluem Acer, Lenovo, HP, Dell, Logitech, Bose, Brother e MSI | Registo profissional gratuito; confirmar ausência de mensalidades, taxas de catálogo/API e restantes custos fixos | API, XML, EDI | Candidato condicionado |
+
+- **MediaMax:** anuncia stock próprio, fornecimento unitário, embalagem neutra e expedição direta ao consumidor pelo fornecedor. Prazo de 24–48 horas anunciado, sujeito a destino, disponibilidade e condições efetivas.
+- **DCS:** distribuidor profissional com preços B2B e ofertas comerciais, que anuncia entrega diretamente ao consumidor em nome do retalhista. Confirmar fornecimento unitário, destinos, prazos, tarifas, embalagem e condições de integração.
+- Aplicar a ambos o filtro comercial obrigatório da secção 3.1: zero adesão paga, mensalidades, anuidades, licenças obrigatórias ou depósitos; catálogo autorizado com preço B2B, referências e stock; sem aquisição antecipada de mercadoria; expedição e logística física asseguradas pelo fornecedor, sem armazém ou transportadoras contratados por nós. Validar também devoluções, garantias, autenticidade, autorização de revenda e rentabilidade com preços efetivos de mercado.
+- Primeiro obter e analisar os catálogos profissionais, os preços líquidos e os portes; só depois escolher produtos, nichos, mercados e eventuais lojas independentes com identidade, domínio, checkout e margem próprios. Não iniciar uma loja de eletrónica ou informática nem alterar o âmbito do Outlet Premium por força deste registo.
+- As características acima são anúncios comerciais recolhidos na investigação, não aprovação contratual nem confirmação de rentabilidade. Acesso aos catálogos privados, custos finais e condições de expedição/devolução permanecem por validar. Nenhuma conta foi criada nem serviço contratado para estes dois fornecedores.
+
 ## 5. Estado e próximos passos
 
 - Conceito Casual & Lifestyle, sete categorias e exclusão de desporto: mantidos.
