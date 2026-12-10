@@ -125,8 +125,8 @@ Registo autorizado pelo proprietário para permitir retomar a investigação e o
 |---:|---|---|---|
 | 1 | [STORK](https://stork.inc/online-retailers) | E-mail enviado pelo proprietário em 10/12/2026, após erro no formulário de registo que persistiu também no Work | Aguardar resposta e ativação; obter catálogo B2B, condições de expedição e confirmação de zero custos fixos |
 | 2 | [MediaMax](https://www.mediamax.es/pt/mayorista-dropshipper-2) | Registo em curso; imagem da página apresentada pelo proprietário em 10/12/2026. Submissão e ativação ainda não confirmadas | Confirmar estado do pedido e obter acesso ao catálogo, preços líquidos, catálogo alargado, API/CSV, portes e devoluções |
-| 3 | [DCS](https://dcs.dk/en/page/eu-distributor) | Pendente | Próximo fornecedor a abordar após concluir a etapa MediaMax |
-| 4 | [BTSWholesaler](https://www.btswholesaler.com/) | Pendente | Solicitar acesso profissional |
+| 3 | [DCS](https://dcs.dk/en/page/eu-distributor) | Conta criada em 10/12/2026; registo confirmado pela plataforma, em análise comercial | Aguardar notificação de ativação; verificar caixa de entrada e spam; depois consultar catálogo e condições B2B |
+| 4 | [BTSWholesaler](https://www.btswholesaler.com/) | Próximo fornecedor | Solicitar acesso profissional enquanto se aguarda a ativação DCS e as restantes respostas |
 | 5 | [Octopia](https://octopia.com/dropshipping/) | Pendente | Confirmar condições e acesso B2B sem custos fixos |
 | 6 | [Styliafoe](https://www.styliafoe.com/en/subscription_landing_d) | Pendente | Confirmar funcionamento atual do programa gratuito |
 | 7 | [OnlyBestBrands](https://onlybestbrands.com/) | Pendente | Solicitar catálogo profissional e expedição unitária |
@@ -140,7 +140,9 @@ Registo autorizado pelo proprietário para permitir retomar a investigação e o
 - Site: [mediamax.es](https://www.mediamax.es/).
 - A página apresenta ligações para métodos de pagamento, envio e entrega, condições de compra, devolução alargada, informação empresarial, política de privacidade, cookies e aviso legal.
 
-A imagem identifica a empresa mas não demonstra, por si só, a ativação da conta nem acesso ao catálogo profissional. Não repetir a candidatura sem verificar o estado. Prosseguir com a DCS sem necessidade de aguardar a resposta da STORK. Manter as condições obrigatórias de zero custos fixos, sem compra antecipada de stock, logística integralmente a cargo do fornecedor e checkout próprio. Não registar credenciais ou dados pessoais do proprietário no repositório.
+A imagem identifica a empresa mas não demonstra, por si só, a ativação da conta nem acesso ao catálogo profissional. Não repetir a candidatura sem verificar o estado. Prosseguir com a BTSWholesaler sem necessidade de aguardar a ativação da DCS ou a resposta da STORK. Manter as condições obrigatórias de zero custos fixos, sem compra antecipada de stock, logística integralmente a cargo do fornecedor e checkout próprio. Não registar credenciais ou dados pessoais do proprietário no repositório.
+
+**DCS — atualização de 10/12/2026:** o formulário rejeitou o domínio Gmail. O registo prosseguiu com o endereço profissional geral@lowcost-europa.eu, cujo encaminhamento foi testado pelo proprietário com sucesso; a mensagem de teste chegou à pasta de spam. As imagens de confirmação da DCS mostram que a conta foi criada e que o registo está em análise, aguardando notificação para iniciar sessão. Não confundir criação de conta com aprovação comercial ou acesso ao catálogo. Verificar caixa de entrada e spam; não repetir o registo. O endereço pessoal de destino e as credenciais não são registados neste repositório. Continuam por validar os preços líquidos, custos fixos, destinos e condições de integração e expedição. Nenhum serviço pago foi contratado.
 
 ## 5. Estado e próximos passos
 
