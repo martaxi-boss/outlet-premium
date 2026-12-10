@@ -126,10 +126,10 @@ Registo autorizado pelo proprietário para permitir retomar a investigação e o
 | 1 | [STORK](https://stork.inc/online-retailers) | E-mail enviado pelo proprietário em 10/12/2026, após erro no formulário de registo que persistiu também no Work | Aguardar resposta e ativação; obter catálogo B2B, condições de expedição e confirmação de zero custos fixos |
 | 2 | [MediaMax](https://www.mediamax.es/pt/mayorista-dropshipper-2) | Registo em curso; imagem da página apresentada pelo proprietário em 10/12/2026. Submissão e ativação ainda não confirmadas | Confirmar estado do pedido e obter acesso ao catálogo, preços líquidos, catálogo alargado, API/CSV, portes e devoluções |
 | 3 | [DCS](https://dcs.dk/en/page/eu-distributor) | Conta criada em 10/12/2026; registo confirmado pela plataforma, em análise comercial | Aguardar notificação de ativação; verificar caixa de entrada e spam; depois consultar catálogo e condições B2B |
-| 4 | [BTSWholesaler](https://www.btswholesaler.com/) | Próximo fornecedor | Solicitar acesso profissional enquanto se aguarda a ativação DCS e as restantes respostas |
-| 5 | [Octopia](https://octopia.com/dropshipping/) | Pendente | Confirmar condições e acesso B2B sem custos fixos |
-| 6 | [Styliafoe](https://www.styliafoe.com/en/subscription_landing_d) | Pendente | Confirmar funcionamento atual do programa gratuito |
-| 7 | [OnlyBestBrands](https://onlybestbrands.com/) | Pendente | Solicitar catálogo profissional e expedição unitária |
+| 4 | [BTSWholesaler](https://www.btswholesaler.com/) | Registo bloqueado em 10/12/2026; o botão de registo abre o login | Contactar departamento comercial para abertura de conta; não excluído |
+| 5 | [Octopia](https://octopia.com/dropshipping/) | Pedido comercial submetido em 10/12/2026; receção confirmada no site | Aguardar contacto da equipa; confirmar acesso B2B e ausência de custos fixos |
+| 6 | [Styliafoe](https://www.styliafoe.com/en/subscription_landing_d) | Registo submetido em 10/12/2026; aguarda verificação dos dados (normalmente 1 a 2 dias úteis, segundo a página de confirmação) | Aguardar validação; confirmar condições atuais do programa gratuito e acesso ao catálogo |
+| 7 | [OnlyBestBrands](https://onlybestbrands.com/) | Próximo fornecedor | Solicitar catálogo profissional, preços líquidos, expedição unitária e ausência de custos fixos |
 | 8 | [Stock IT B2B](https://stockitb2b.com/) | Pendente | Confirmar expedição direta e embalagem neutra sem fatura grossista |
 | 9 | Restantes grossistas da investigação | Pendentes | Validar condições, catálogos e preços |
 
@@ -140,9 +140,15 @@ Registo autorizado pelo proprietário para permitir retomar a investigação e o
 - Site: [mediamax.es](https://www.mediamax.es/).
 - A página apresenta ligações para métodos de pagamento, envio e entrega, condições de compra, devolução alargada, informação empresarial, política de privacidade, cookies e aviso legal.
 
-A imagem identifica a empresa mas não demonstra, por si só, a ativação da conta nem acesso ao catálogo profissional. Não repetir a candidatura sem verificar o estado. Prosseguir com a BTSWholesaler sem necessidade de aguardar a ativação da DCS ou a resposta da STORK. Manter as condições obrigatórias de zero custos fixos, sem compra antecipada de stock, logística integralmente a cargo do fornecedor e checkout próprio. Não registar credenciais ou dados pessoais do proprietário no repositório.
+A imagem identifica a empresa mas não demonstra, por si só, a ativação da conta nem acesso ao catálogo profissional. Não repetir a candidatura sem verificar o estado. Prosseguir pela ordem de trabalhos atualizada, sem necessidade de aguardar as respostas dos fornecedores já contactados. Manter as condições obrigatórias de zero custos fixos, sem compra antecipada de stock, logística integralmente a cargo do fornecedor e checkout próprio. Não registar credenciais ou dados pessoais do proprietário no repositório.
 
 **DCS — atualização de 10/12/2026:** o formulário rejeitou o domínio Gmail. O registo prosseguiu com o endereço profissional geral@lowcost-europa.eu, cujo encaminhamento foi testado pelo proprietário com sucesso; a mensagem de teste chegou à pasta de spam. As imagens de confirmação da DCS mostram que a conta foi criada e que o registo está em análise, aguardando notificação para iniciar sessão. Não confundir criação de conta com aprovação comercial ou acesso ao catálogo. Verificar caixa de entrada e spam; não repetir o registo. O endereço pessoal de destino e as credenciais não são registados neste repositório. Continuam por validar os preços líquidos, custos fixos, destinos e condições de integração e expedição. Nenhum serviço pago foi contratado.
+
+**BTSWholesaler — atualização de 10/12/2026:** as tentativas do proprietário de abrir o registo encaminharam para a janela de início de sessão. O acesso profissional não foi concluído. Deixar pendente de contacto comercial direto; não repetir tentativas idênticas nem considerar o fornecedor excluído.
+
+**Octopia — atualização de 10/12/2026:** formulário de contacto comercial submetido pelo proprietário. A página de confirmação informa que um membro da equipa entrará em contacto. Foi solicitado catálogo B2B, preços grossistas, disponibilidade de stock, integração com tecnologia e checkout próprios, expedição direta pelo fornecedor e condições comerciais sem custos fixos. Não confundir receção do pedido com aprovação ou ativação de conta.
+
+**Styliafoe — atualização de 10/12/2026:** registo submetido pelo proprietário. A imagem de confirmação indica que a equipa verificará a informação fornecida durante o registo; o prazo habitual anunciado é de, no máximo, 1 a 2 dias úteis. A aprovação, acesso efetivo ao catálogo e condições definitivas ainda não estão confirmados. Não repetir o registo enquanto aguarda validação.
 
 ## 5. Estado e próximos passos
 
