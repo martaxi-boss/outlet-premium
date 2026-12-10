@@ -117,6 +117,31 @@ Registo autorizado pelo proprietário das duas descobertas comerciais seguintes,
 - Primeiro obter e analisar os catálogos profissionais, os preços líquidos e os portes; só depois escolher produtos, nichos, mercados e eventuais lojas independentes com identidade, domínio, checkout e margem próprios. Não iniciar uma loja de eletrónica ou informática nem alterar o âmbito do Outlet Premium por força deste registo.
 - As características acima são anúncios comerciais recolhidos na investigação, não aprovação contratual nem confirmação de rentabilidade. Acesso aos catálogos privados, custos finais e condições de expedição/devolução permanecem por validar. Nenhuma conta foi criada nem serviço contratado para estes dois fornecedores.
 
+### 4.6. Ponto de situação e ordem de trabalhos comerciais — 10/12/2026
+
+Registo autorizado pelo proprietário para permitir retomar a investigação e os pedidos de acesso aos catálogos sem repetir etapas. A ordem abaixo é operacional, não uma classificação de rentabilidade nem autorização para contratar serviços.
+
+| Ordem | Fornecedor | Estado | Próxima ação |
+|---:|---|---|---|
+| 1 | [STORK](https://stork.inc/online-retailers) | E-mail enviado pelo proprietário em 10/12/2026, após erro no formulário de registo que persistiu também no Work | Aguardar resposta e ativação; obter catálogo B2B, condições de expedição e confirmação de zero custos fixos |
+| 2 | [MediaMax](https://www.mediamax.es/pt/mayorista-dropshipper-2) | Registo em curso; imagem da página apresentada pelo proprietário em 10/12/2026. Submissão e ativação ainda não confirmadas | Confirmar estado do pedido e obter acesso ao catálogo, preços líquidos, catálogo alargado, API/CSV, portes e devoluções |
+| 3 | [DCS](https://dcs.dk/en/page/eu-distributor) | Pendente | Próximo fornecedor a abordar após concluir a etapa MediaMax |
+| 4 | [BTSWholesaler](https://www.btswholesaler.com/) | Pendente | Solicitar acesso profissional |
+| 5 | [Octopia](https://octopia.com/dropshipping/) | Pendente | Confirmar condições e acesso B2B sem custos fixos |
+| 6 | [Styliafoe](https://www.styliafoe.com/en/subscription_landing_d) | Pendente | Confirmar funcionamento atual do programa gratuito |
+| 7 | [OnlyBestBrands](https://onlybestbrands.com/) | Pendente | Solicitar catálogo profissional e expedição unitária |
+| 8 | [Stock IT B2B](https://stockitb2b.com/) | Pendente | Confirmar expedição direta e embalagem neutra sem fatura grossista |
+| 9 | Restantes grossistas da investigação | Pendentes | Validar condições, catálogos e preços |
+
+**Identificação pública da MediaMax**, transcrita da imagem enviada pelo proprietário em 10/12/2026:
+- Denominação: MEDIAMAX B2B SLU.
+- Identificação fiscal publicada: ES B16403453.
+- Morada publicada: Avenida Aguilera 47, 03007 Alicante, Espanha.
+- Site: [mediamax.es](https://www.mediamax.es/).
+- A página apresenta ligações para métodos de pagamento, envio e entrega, condições de compra, devolução alargada, informação empresarial, política de privacidade, cookies e aviso legal.
+
+A imagem identifica a empresa mas não demonstra, por si só, a ativação da conta nem acesso ao catálogo profissional. Não repetir a candidatura sem verificar o estado. Prosseguir com a DCS sem necessidade de aguardar a resposta da STORK. Manter as condições obrigatórias de zero custos fixos, sem compra antecipada de stock, logística integralmente a cargo do fornecedor e checkout próprio. Não registar credenciais ou dados pessoais do proprietário no repositório.
+
 ## 5. Estado e próximos passos
 
 - Conceito Casual & Lifestyle, sete categorias e exclusão de desporto: mantidos.
