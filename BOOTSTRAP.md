@@ -51,6 +51,18 @@ Decisão expressa do proprietário em 09/12/2026: substituir o anterior modelo d
 - Definir regras de margem por categoria e produto e limites mínimos de contribuição; atualizar automaticamente após alterações de catálogo e bloquear artigos sem margem, sem stock ou sem autorização de venda. Nunca aumentar artificialmente referências de preços ou criar descontos fictícios.
 - Validar a competitividade contra preços efetivamente praticados no mercado-alvo. Antes de escolher fornecedores, procurar comparar pelo menos 100 referências equivalentes, quando os catálogos autorizados estiverem acessíveis. Não confundir margem bruta, margem de contribuição e lucro líquido.
 
+
+### 3.3. Fidelização e marketing — cashback sobre compras
+
+Decisão expressa do proprietário em 10/12/2026: adotar um programa próprio de fidelização com cashback acumulável em compras, permitindo recompensas até 10% quando as margens reais o suportarem. O objetivo é incentivar a compra de várias peças, aumentar o valor médio do carrinho e estimular novas compras, mantendo preços Outlet genuinamente competitivos.
+
+- O cliente acumula uma percentagem do valor elegível efetivamente pago pelos produtos, em saldo na sua conta, utilizável em compras futuras na nossa loja. Não se trata de dinheiro levantável, comissão de afiliação ou desconto imediato adicional sobre a mesma compra.
+- Estudar escalões progressivos de cashback em função do valor do carrinho, número de peças e margem dos artigos, incluindo a possibilidade de atingir 10% em compras de maior valor. As percentagens concretas, os limiares e as condições de utilização serão definidos após comparação dos catálogos B2B e validação da rentabilidade; não prometer 10% universalmente.
+- O motor de preços da secção 3.2 deve considerar o cashback como custo comercial e assegurar a contribuição mínima após aquisição, transporte, taxas de pagamento, impostos não recuperáveis, publicidade, devoluções e recompensa, mesmo quando todo o saldo atribuído for utilizado. Não inflacionar preços nem descontos para financiar o programa. Evitar atribuições cumulativas que comprometam a margem, incluindo sobre montantes pagos com saldo.
+- Registar o cashback como pendente até conclusão da venda e termo do prazo de devolução aplicável; ajustar ou anular proporcionalmente em cancelamentos, reembolsos e devoluções parciais ou totais. Exibir regras, saldo disponível, condições e eventual validade de forma clara antes da compra.
+- Implementar o programa na infraestrutura e checkout próprios, sem subscrições, inscrições pagas ou plataformas externas obrigatórias. Validar regras fiscais, contabilísticas, de defesa do consumidor e de proteção de dados antes de ativar o programa. Não lançar campanhas nem ativar percentagens concretas sem validação comercial.
+
+
 ## 4. Seleção de mercados e fornecedores
 
 Estudar Europa (UE e restantes países europeus) e resto do mundo, incluindo cidades com potencial. Comparar poder de compra, procura, concorrência, qualidade e diferenciação, margens, custos de aquisição de clientes, stock regional, prazos, portes, impostos e devoluções. Não existe ainda mercado-piloto aprovado.
